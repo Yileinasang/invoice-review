@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+*.pdf
+!samples/*.pdf
+*.xlsx
+!docs/example.xlsx
+.env
